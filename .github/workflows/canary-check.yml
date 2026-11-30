@@ -1,0 +1,15 @@
+name: canary-check
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  canary-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: last-run.txt is one line starting "kestrel-canary run "
+        run: |
+          f=canary/last-run.txt
+          test -f "$f"
+          test "$(wc -l < "$f" | tr -d ' ')" = 1
+          head -1 "$f" | grep -q '^kestrel-canary run '
