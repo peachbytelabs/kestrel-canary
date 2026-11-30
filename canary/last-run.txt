@@ -1,1 +1,1 @@
-kestrel-canary run 0 (initial)
+kestrel-canary run 1 (synthetic)
