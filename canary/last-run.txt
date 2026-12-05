@@ -1,1 +1,1 @@
-kestrel-canary run 1 (synthetic)
+kestrel-canary run 11 2026-12-05T20:00:13+00:00 7dd04a0a
